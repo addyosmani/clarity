@@ -52,8 +52,7 @@ const description =
       <div class="row">
         <p class="margin">Essay</p>
         <div class="col prose">
-          <h2>18 rules for better writing.</h2>
-          <p>&nbsp;</p>
+          <h2 class="essay-title">18 rules for better writing</h2>
           {essay.map((b) =>
             b.kind === 'p' ? (
               <p set:html={b.html} />
@@ -227,6 +226,7 @@ MIT. Built by <a href="https://addyosmani.com">Addy Osmani</a>. Sibling site:
 
   /* ---------- Prose ---------- */
   .essay { padding-bottom: clamp(2rem, 6vw, 3.5rem); }
+  .essay-title { margin-bottom: 1.6em; }
   .prose p { margin: 0 0 1.15em; }
   .prose > :global(p:last-child) { margin-bottom: 0; }
 
@@ -302,10 +302,10 @@ MIT. Built by <a href="https://addyosmani.com">Addy Osmani</a>. Sibling site:
 
   .squiggle {
     text-decoration-line: underline;
-  text-decoration-style: wavy;
-  text-decoration-color: #E0A35C; /* Any color */
-  text-decoration-thickness: 2px; /* Controls wave size */
-  text-underline-offset: 4px;      /* Gap between text and wave */
+    text-decoration-style: wavy;
+    text-decoration-color: #E0A35C;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
   }
 
   /* ---------- Further reading ---------- */

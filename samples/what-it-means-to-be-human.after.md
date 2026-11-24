@@ -1,23 +1,13 @@
-# What it means to be human
+# What It Means to Be Human
 
-A machine can process a sunset as wavelengths and intensities. It cannot tell us what it feels
-like to watch one alone.
+Machines now reason through problems that once required doctoral training. Algorithms compose music, generate images, and write poetry that many listeners can't tell apart from human work. As AI advances, the old question of what it means to be human has come back with new force.
 
-That difference has become harder to ignore as machines take on work once used to define human
-ability. They solve difficult problems, compose music, generate images, and write poetry. If we
-define ourselves only by what we can do, each new capability makes the boundary less certain.
+We have long answered it with a few capacities: we reason, we create, we love. That definition is now under pressure. This isn't a new anxiety, since every technological revolution has made people reconsider what makes humans unique. What's different this time is the speed and the scope.
 
-Experience gives us a more useful place to look. We know we will die, and that knowledge shapes
-our choices. We think through bodies that hunger, tire, and age. We become ourselves through
-relationships with other people. These limits are part of the experience, not defects outside
-it.
+Perhaps the answer lies less in what we can do than in how we experience doing it. A machine can process a sunset into wavelengths and intensities. It cannot feel the particular ache of watching one alone. Experts argue that this felt quality of experience, sometimes called qualia, is a frontier that computation may never cross.
 
-We also turn events into stories. A life does not arrive with a beginning, middle, and end
-already marked. We choose what to connect and what it means. The story may change as we do.
+Three facts of human life point the same way. We know we will die, and that knowledge shapes every choice we make. We think through bodies that hunger, tire, and age. And we become ourselves only through other people. No amount of processing power can replicate these. Our limits are part of the human condition, not flaws in it.
 
-This does not settle whether a machine can be conscious or whether human experience is unique.
-The source draft offers no evidence strong enough to settle either question. It does suggest a
-smaller claim worth keeping: capability alone is a thin definition of a person.
+We also need to make sense of our lives, and that need stays constant while culture and technology change. We are storytelling animals. We don't simply live through events; we shape them into arcs with beginnings, middles, and ends. Studies show that people who report a strong sense of purpose live longer, healthier lives. This capacity for making meaning may be the most human trait of all.
 
-The daily choices remain. How do we treat another person who is tired, frightened, aging, or
-alone? Whatever technology can produce, that question still belongs to us.
+No single discovery will settle what makes us human. It will be answered, as it always has been, in the daily choices we make about how to treat one another.

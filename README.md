@@ -231,6 +231,7 @@ references/edit.md           editing diagnoses and fidelity safeguards
 references/longform.md       positive craft for essays, articles, talks, and narrative
 references/medium.md         exceptions for docs, academic, messages, UI, and other media
 references/review.md         review format and verdicts
+references/examples.md       worked rewrites, a review, and a co-write, with the reasoning
 evals/cases.json             shared behavioral cases and preservation requirements
 evals/JUDGE.md               blinded comparison protocol
 scripts/prose_stats.py       diagnostic linter, with no composite score by design
@@ -262,13 +263,14 @@ cp commands/*.md ~/.claude/commands/
 
 ### What each mode does
 
-**`/clarity review draft.md`** leads with the piece-level verdict, then goes line by line,
-marking each one `keep`, `revise`, `ask-author`, or `cut`. The `ask-author` verdict is the
+**`/clarity review draft.md`** leads with a short verdict on the whole piece, then ranks the
+findings, biggest first, marking each one `keep`, `revise`, `ask-author`, or `cut`. The `ask-author` verdict is the
 useful one: the line is fixable, but the fix needs a fact only you have, so it asks instead of
 inventing.
 
 **`/clarity rewrite draft.md`** diagnoses missing substance, wrong register, weak development,
-and surface patterning in that order. Give it a sample of your own writing whenever you can. A
+and surface patterning in that order. The rewrite usually comes back shorter than the draft,
+with every claim at its original strength and any gap marked `[TK]` instead of filled in. Give it a sample of your own writing whenever you can. A
 sample outranks every default in the skill, down to punctuation and degree of formality, but it
 is never a source of facts for the new piece. See `samples/` for two fact-preserving
 before-and-after pairs, plus an interview-built draft and its transcript.
@@ -323,8 +325,11 @@ claim is inspectable. It also labels two model rewrites as such. The details are
 The skill's behavioral claims can be tested separately from its prose examples.
 `evals/cases.json` defines factual-preservation, mode-boundary, medium-fit, false-positive, and
 authorship cases. `evals/JUDGE.md` defines a blinded comparison against a baseline or competing
-skill. Results should be published with model versions, prompts, outputs, judge identities, and
-failures; the repository does not claim a benchmark win before those results exist.
+skill. Results are published with model versions, prompts, outputs, judge identities, and
+failures. The first run is in [`evals/results/2026-11-opus-5-5/`](evals/results/2026-11-opus-5-5/):
+on Claude Opus 5.5, a blinded judge preferred 0.3.0 over 0.2.1 in 29 of 44 comparisons on the
+original cases (4 for 0.2.1, 11 ties). 0.3.0 had no hard-gate failures. The report also lists
+the cases where 0.3.0 did not win.
 
 ### Linting
 
@@ -338,19 +343,19 @@ The output localizes habits and refuses to produce a score. Read it as a map of 
 
 ## Further reading
 
-**Books.** *On Writing Well* by William Zinsser, which is the one to read if you read one.
-*The Elements of Style* by Strunk & White. *Several Short Sentences About Writing* by Verlyn
-Klinkenborg, for the argument that the sentence is the unit of composition and everything else
-follows from it.
-
-**Essays and books**
+**Books**
 
 - [On Writing Well](https://www.amazon.com/Writing-Well-Classic-Guide-Nonfiction/dp/0060891548),
-  William Zinsser, the classic guide to writing well.
+  William Zinsser. The one to read if you read one.
+- [The Elements of Style](https://www.amazon.com/Elements-Style-William-Strunk-Jr/dp/020530902X),
+  Strunk & White, the classic short guide.
 - [The Sense of Style](https://www.amazon.com/Sense-Style-Thinking-Writing-English/dp/0143127799),
   Steven Pinker, on how the brain reads and how that affects writing.
-- [The Elements of Style](https://www.amazon.com/Elements-Style-William-Strunk-Jr/dp/020530902X),
-  Strunk & White, the classic guide to writing well.
+- *Several Short Sentences About Writing*, Verlyn Klinkenborg, for the argument that the
+  sentence is the unit of composition and everything else follows from it.
+
+**Essays**
+
 - [Principles of Writing Well](https://jlzych.com/writing/), Jeff Zych. A distillation of
   Zinsser and Strunk, and the cleanest single page on this subject I know.
 - [Politics and the English Language](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/),
@@ -364,10 +369,11 @@ follows from it.
 - [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing),
   maintained by WikiProject AI Cleanup, built from thousands of real cleanups.
 
-**Related projects.** 
+**Related projects**
 
-[hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop),
-[blader/humanizer](https://github.com/blader/humanizer), and
-[adewale/anti-slop-writing](https://github.com/adewale/anti-slop-writing) are also worth looking at.
+- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop),
+  [blader/humanizer](https://github.com/blader/humanizer), and
+  [adewale/anti-slop-writing](https://github.com/adewale/anti-slop-writing) are also worth
+  looking at.
 
 MIT.
