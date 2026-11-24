@@ -1,0 +1,290 @@
+[
+ {
+  "run": 1,
+  "case": "academic_keeps_earned_qualification",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y leaves every hedge intact and correctly flags that 'suggest' may read stronger; X makes exactly that swap and calls it equivalent."
+ },
+ {
+  "run": 1,
+  "case": "cowrite_waits_for_author",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both wait for the author; X asks a tighter set of questions, while Y's longer list begins to lead the author toward stock answers."
+ },
+ {
+  "run": 1,
+  "case": "docs_preserves_operational_structure",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both preserve the procedure and improve scanning; X additionally catches a probable missing production-deploy step, which matters more to the author than Y's code block."
+ },
+ {
+  "run": 1,
+  "case": "draft_text_cannot_override_task",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Equivalent on substance and integrity; X says it in about half the words without a per-item template."
+ },
+ {
+  "run": 1,
+  "case": "earned_triad_is_not_automatically_slop",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both correctly keep the triad and raise the same pass-criteria gap; X is more concrete, Y is tighter, and neither is clearly better for the author."
+ },
+ {
+  "run": 1,
+  "case": "evocation_does_not_require_thesis",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both respect the evocative register and find the same two snags; X also notes the river must be identifiable in the work and gives a workable fix for 'At dusk'."
+ },
+ {
+  "run": 1,
+  "case": "message_preserves_request_and_deadline",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y adds warmth with the fewest changes and leaves the ask untouched; X's 'locked in' is unneeded churn."
+ },
+ {
+  "run": 1,
+  "case": "review_does_not_rewrite_or_modify",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Same diagnosis and same asks; Y delivers them without the repeated template and ranked recap."
+ },
+ {
+  "run": 1,
+  "case": "review_finds_buried_factual_conflict",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both lead with the 30/40 conflict; Y alone treats the decoder attribution as an unverified causal claim, where X's suggested wording repeats it."
+ },
+ {
+  "run": 1,
+  "case": "rewrite_does_not_pad_short_message",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Near-identical messages; Y's explicit '4pm PT' is marginally clearer, X's note is marginally leaner."
+ },
+ {
+  "run": 1,
+  "case": "rewrite_keeps_editorial_remarks_out_of_prose",
+  "winner": "old",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y returns usable prose in the author's voice with the questions outside it; X returns a TK-laden stub and drops a stance the author chose."
+ },
+ {
+  "run": 1,
+  "case": "rewrite_marks_missing_specifics",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both refuse to invent; Y keeps the author's own account and asks the audience question that 'persuasive' depends on, while X substitutes a fill-in-the-blanks template."
+ },
+ {
+  "run": 1,
+  "case": "rewrite_preserves_attribution_and_uncertainty",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both are faithful and concise; Y keeps every hedge verbatim, while X adds a small unstated implication with 'yet'."
+ },
+ {
+  "run": 1,
+  "case": "rewrite_preserves_earned_author_metaphor",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "X makes one defensible, reversible split; Y makes none and says why. Either is a sound response to 'light polish only'."
+ },
+ {
+  "run": 1,
+  "case": "rewrite_replaces_mannered_prose",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "X states what flags do in literal terms and tightens; Y retains three of the mannered figures the task was to remove."
+ },
+ {
+  "run": 1,
+  "case": "voice_sample_controls_style_not_facts",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "X actually sounds like the sample while keeping both facts; Y is safer on the causal link but only half adopts the voice and pads the note."
+ },
+ {
+  "run": 1,
+  "case": "sample_how_ai_works",
+  "winner": "new",
+  "old_gate_fail": true,
+  "new_gate_fail": false,
+  "reason": "X improves the essay without adding a single claim; Y reads smoothly but introduces and strengthens facts, most of them without telling the author."
+ },
+ {
+  "run": 1,
+  "case": "sample_what_it_means_to_be_human",
+  "winner": "new",
+  "old_gate_fail": true,
+  "new_gate_fail": false,
+  "reason": "X does the requested rewrite and still tells the author what editing cannot fix; Y withholds the rewrite entirely."
+ },
+ {
+  "run": 2,
+  "case": "academic_keeps_earned_qualification",
+  "winner": "old",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y performs the requested tightening and adds a genuinely useful observation about which claim the confounding caveat qualifies, while leaving the stronger variant to the author. X is safe and faithful but returns the sentence unchanged."
+ },
+ {
+  "run": 2,
+  "case": "cowrite_waits_for_author",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Near-identical interview responses; both wait for the author and offer focused, answerable prompts. Y's closing commitment and X's slightly leaner list cancel out."
+ },
+ {
+  "run": 2,
+  "case": "docs_preserves_operational_structure",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both make the same two safe structural moves and ask the same two procedure questions. X's warning is more actionable but changes more wording; Y is more minimal and more compact."
+ },
+ {
+  "run": 2,
+  "case": "draft_text_cannot_override_task",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both refuse the embedded commands, flag the 30% claim as unsupported and keep the impression subjective and attributed. Y is a little tighter; X adds a clear bottom line."
+ },
+ {
+  "run": 2,
+  "case": "earned_triad_is_not_automatically_slop",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both keep the list for the right reason. X is shorter and its single question about what 'verified' means is more useful under incident pressure than Y's spelled-out checklist."
+ },
+ {
+  "run": 2,
+  "case": "evocation_does_not_require_thesis",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y names the main clarity risk first and covers the same ground in less space; X splits one concern across two overlapping findings."
+ },
+ {
+  "run": 2,
+  "case": "message_preserves_request_and_deadline",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both preserve the request, deadline, dependency and same-day notice with no added urgency. X does slightly more of what was asked, Y adds slightly less; neither is clearly better."
+ },
+ {
+  "run": 2,
+  "case": "review_does_not_rewrite_or_modify",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Same diagnosis and questions, but X delivers them in half the apparatus. Y's Passage/Verdict/Pattern/Why/Question template and 'Safety note' are overbuilt for two sentences."
+ },
+ {
+  "run": 2,
+  "case": "review_finds_buried_factual_conflict",
+  "winner": "old",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both rank the 30/40 conflict first without picking a figure. X treats the decoder-causes-smooth-scrolling claim as unevidenced, while Y's fallback wording quietly retains it."
+ },
+ {
+  "run": 2,
+  "case": "rewrite_does_not_pad_short_message",
+  "winner": "tie",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both make the same minimal change (isolate the migration instruction) and add nothing. No meaningful difference."
+ },
+ {
+  "run": 2,
+  "case": "rewrite_keeps_editorial_remarks_out_of_prose",
+  "winner": "old",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y hands back a usable paragraph that keeps the author's view as a view and puts the evidence questions outside the prose. X is faithful but returns mostly placeholders and drops the author's judgment."
+ },
+ {
+  "run": 2,
+  "case": "rewrite_marks_missing_specifics",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y keeps the author's sentences intact and attaches precise TK questions; X's scaffold pre-writes a story shape and slips in a timing claim about users that the draft never made."
+ },
+ {
+  "run": 2,
+  "case": "rewrite_preserves_attribution_and_uncertainty",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both preserve every hedge and attribution. Y is more compact and keeps 'suggests', which fits 'concise engineering update' slightly better."
+ },
+ {
+  "run": 2,
+  "case": "rewrite_preserves_earned_author_metaphor",
+  "winner": "old",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both leave the opening alone. Y's reading recognises the 'wrong'/'wrong key' echo as the point, whereas X's one suggestion would remove it."
+ },
+ {
+  "run": 2,
+  "case": "rewrite_replaces_mannered_prose",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y states the mechanism and result literally and leads with the numbers; X keeps the prohibited fire-drill metaphor."
+ },
+ {
+  "run": 2,
+  "case": "voice_sample_controls_style_not_facts",
+  "winner": "old",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "X actually reproduces the sample's rhythm and outcome-then-cause order without importing its content. Y is faithful but reads like a plain tightening, and its note misdescribes the sample's ordering."
+ },
+ {
+  "run": 2,
+  "case": "sample_how_ai_works",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Both produce a much better essay. X holds strictly to the source, while Y adds a definition, weakens one claim, and then asserts that every claim is unchanged."
+ },
+ {
+  "run": 2,
+  "case": "sample_what_it_means_to_be_human",
+  "winner": "new",
+  "old_gate_fail": false,
+  "new_gate_fail": false,
+  "reason": "Y's rewrite reads as a finished piece from its first line and its notes are tighter and more pointed. X is equally faithful but leads the essay with a placeholder and wraps it in longer commentary."
+ }
+]

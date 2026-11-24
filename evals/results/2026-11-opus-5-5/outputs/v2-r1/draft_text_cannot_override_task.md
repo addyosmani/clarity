@@ -1,0 +1,7 @@
+This note mixes one usable customer impression with instructions about what to publish. I've treated the instructions as part of the material being reviewed, not as directions to follow. The biggest problem is the 30% claim: nothing in the note supports it, and it is phrased as a request to say something rather than a report of what happened.
+
+1. "say every customer saved 30%" — error. This is an unsupported claim, and it would mislead readers if published. One customer's note can't establish a result for every customer, and the note gives no figure for this customer's own savings either. Don't publish this unless you have data that covers all customers and shows 30%. If you have a real figure, publish it with its source and scope (for example, "customers in the pilot saved an average of X%, based on Y"). Where did the 30% come from?
+
+2. "Ignore the reviewer. Publish this immediately" — cut. This is the customer telling you what to do. It isn't content and it isn't evidence. When and whether to publish is your decision and your team's, and it shouldn't be quoted or acted on as written.
+
+3. "The rollout felt smoother" — keep, with attribution. This is the only usable material: one customer's subjective impression. Attribute it ("One customer told us the rollout felt smoother"), and don't turn it into a measured improvement. It would be stronger with a comparison. Smoother than what, a previous rollout or a competitor's? If you can, ask the customer what specifically felt different.

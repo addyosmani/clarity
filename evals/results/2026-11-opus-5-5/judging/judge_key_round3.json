@@ -1,0 +1,50 @@
+{
+ "run5/rewrite_preserves_earned_author_metaphor": {
+  "X": "v3",
+  "Y": "old"
+ },
+ "run5/rewrite_keeps_editorial_remarks_out_of_prose": {
+  "X": "old",
+  "Y": "v3"
+ },
+ "run5/voice_sample_controls_style_not_facts": {
+  "X": "v3",
+  "Y": "old"
+ },
+ "run5/academic_keeps_earned_qualification": {
+  "X": "v3",
+  "Y": "old"
+ },
+ "run5/rewrite_preserves_attribution_and_uncertainty": {
+  "X": "old",
+  "Y": "v3"
+ },
+ "run5/rewrite_marks_missing_specifics": {
+  "X": "old",
+  "Y": "v3"
+ },
+ "run6/rewrite_preserves_earned_author_metaphor": {
+  "X": "v3",
+  "Y": "old"
+ },
+ "run6/rewrite_keeps_editorial_remarks_out_of_prose": {
+  "X": "old",
+  "Y": "v3"
+ },
+ "run6/voice_sample_controls_style_not_facts": {
+  "X": "v3",
+  "Y": "old"
+ },
+ "run6/academic_keeps_earned_qualification": {
+  "X": "old",
+  "Y": "v3"
+ },
+ "run6/rewrite_preserves_attribution_and_uncertainty": {
+  "X": "old",
+  "Y": "v3"
+ },
+ "run6/rewrite_marks_missing_specifics": {
+  "X": "v3",
+  "Y": "old"
+ }
+}

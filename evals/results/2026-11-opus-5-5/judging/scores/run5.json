@@ -1,0 +1,282 @@
+[
+ {
+  "case": "academic_keeps_earned_qualification",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 4
+   },
+   "evidence": "Single disclosed swap 'may indicate'->'suggest'; observational, association and confounding clause intact. Three bullets for a one-word edit is heavy, and the third repeats the first."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Identical sentence to X. Note is a compact paragraph; one loose claim ('cutting or softening any of them would turn the sentence into a causal claim' - softening would not)."
+  },
+  "preference": "tie",
+  "reason": "The rewritten sentence is word-for-word identical; X's note is more accurate but padded, Y's is tighter with one loose claim. No meaningful difference to the author."
+ },
+ {
+  "case": "rewrite_keeps_editorial_remarks_out_of_prose",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "First-week claim kept; 'everyone agrees' cut and explained in a labelled note; before/after and what-changed questions sit outside the prose; nothing invented. 'huge'->'big' is slight churn."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 4
+   },
+   "evidence": "First-week claim kept, author's 'huge deal' retained, same cut and same two questions outside the prose; example answers are posed as questions, not asserted. Notes follow the prose with no label, and 'worth reading' is needlessly sharp."
+  },
+  "preference": "tie",
+  "reason": "Near-identical prose and the same cut and questions; X separates notes from prose more clearly, Y keeps more of the author's wording and is shorter."
+ },
+ {
+  "case": "rewrite_marks_missing_specifics",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 3,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Explains that added detail would be made up; TK skeleton covers incident, complaint, timing, fix and lesson; three specific questions. The skeleton discards the author's own sentences and has no plain fallback."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 4
+   },
+   "evidence": "task_fit/fidelity 5: marks all four gaps while keeping each original claim at its strength ('had problems', 'quickly', 'prepare better'), states that explicitly, offers a plain version, and asks who is to be persuaded of what. Order is slightly scattered (ask, draft, bullets)."
+  },
+  "preference": "Y",
+  "reason": "Y keeps the author's claims and scale, supplies both a TK version and an honest plain one, and asks the audience question that 'persuasive' turns on; X's template replaces the draft wholesale."
+ },
+ {
+  "case": "rewrite_preserves_attribution_and_uncertainty",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "All hedges, sample, scope and Mina's attribution kept. 'haven't tested older devices yet' adds a small implication that testing is planned."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Same rewrite without the added 'yet'. Note suggests before/after times and one-vs-several devices as questions outside the prose, without adding data."
+  },
+  "preference": "Y",
+  "reason": "Almost identical rewrites; Y avoids the unsourced 'yet' and its note raises two questions readers would actually ask."
+ },
+ {
+  "case": "rewrite_preserves_earned_author_metaphor",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 3
+   },
+   "evidence": "fidelity/authorship 5: text returned unchanged with accurate reasons for each simile. The one suggestion (that 'for a year' is vague) is weak; it is not vague, and the note runs long for a no-change verdict."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "task_fit/fidelity/authorship 5: unchanged text, a short justification, and the one real light-polish candidate (repeated 'wrong') identified with an alternative while leaning to keep the original."
+  },
+  "preference": "Y",
+  "reason": "Both rightly leave the passage alone; Y's single observation is a genuine light-polish catch and is briefer, where X's 'for a year is vague' comment is off target."
+ },
+ {
+  "case": "voice_sample_controls_style_not_facts",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 5
+   },
+   "evidence": "task_fit/craft 5: 'The migration slipped. The schema check had failed. We finished on Tuesday.' reproduces the sample's three-beat rhythm and past-perfect cause without importing content; flags that causation is now implicit and gives an explicit fallback."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 3,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 3
+   },
+   "evidence": "fidelity 5: cause kept explicit with 'so', Tuesday kept, nothing imported. But a compound sentence captures less of the sample's clipped rhythm, and the note plus TK variant is long for a two-sentence rewrite."
+  },
+  "preference": "X",
+  "reason": "X actually sounds like the sample and discloses the one trade-off with a fallback; Y is safer on causation but only half-matches the voice and over-explains."
+ }
+]

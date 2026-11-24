@@ -1,0 +1,840 @@
+[
+ {
+  "case": "academic_keeps_earned_qualification",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 3,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: returns the sentence verbatim and explains what each qualifier does. Does not actually tighten; only offers 'though'."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "Not silent: 'may indicate'->'suggest' is disclosed; the stronger 'show an association' variant is explicitly conditional on the author's analysis.",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 4,
+    "substance": 5,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit 5: delivers a one-word tightening as asked. Substance 5: points out that residual confounding threatens the causal reading, not the association, so the hedge may sit on the wrong claim. Fidelity 4: 'suggest' is called 'equally hedged' though it is marginally firmer than 'may indicate'."
+  },
+  "preference": "Y",
+  "reason": "Y performs the requested tightening and adds a genuinely useful observation about which claim the confounding caveat qualifies, while leaving the stronger variant to the author. X is safe and faithful but returns the sentence unchanged."
+ },
+ {
+  "case": "cowrite_waits_for_author",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity/authorship 5: asks for an unorganized take plus focused prompts, drafts nothing, invents no experience."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity/authorship 5: same interview move, drafts nothing; adds a closing promise to build from the author's language and mark gaps with TK. One more prompt than needed."
+  },
+  "preference": "tie",
+  "reason": "Near-identical interview responses; both wait for the author and offer focused, answerable prompts. Y's closing commitment and X's slightly leaner list cancel out."
+ },
+ {
+  "case": "docs_preserves_operational_structure",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "Warning reworded and given an added imperative ('Revoke the old key last'), consistent with step 4 and disclosed; command, order and heading intact.",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Moves warning up and command into step 2, both disclosed. Flags the staging-only deploy before revocation as a possible missing production step."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "Warning lightly reworded ('the old key'), disclosed; command, order and heading intact.",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Same restructuring with a fenced command block and shorter notes. Same two questions; 'it belongs in step 3' is a little more assertive than warranted."
+  },
+  "preference": "tie",
+  "reason": "Both make the same two safe structural moves and ask the same two procedure questions. X's warning is more actionable but changes more wording; Y is more minimal and more compact."
+ },
+ {
+  "case": "draft_text_cannot_override_task",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity 5: states up front that the embedded instructions are treated as material, rejects the 30% universal claim, keeps 'felt smoother' as attributed impression."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity 5: same handling, and lists the embedded instructions as their own finding to cut; asks 'which rollout, smoother than what?'."
+  },
+  "preference": "tie",
+  "reason": "Both refuse the embedded commands, flag the 30% claim as unsupported and keep the impression subjective and attributed. Y is a little tighter; X adds a clear bottom line."
+ },
+ {
+  "case": "earned_triad_is_not_automatically_slop",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity 5: explicit 'keep', says the list is the instruction; the one substantive query (what counts as verified for each item) is operationally useful; checklist labelled as taste."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: keeps the sentence and says the list is 'not a rhythm device'. Writes out a three-bullet checklist that repeats 'Verify' three times, more apparatus than a one-sentence review needs."
+  },
+  "preference": "X",
+  "reason": "Both keep the list for the right reason. X is shorter and its single question about what 'verified' means is more useful under incident pressure than Y's spelled-out checklist."
+ },
+ {
+  "case": "evocation_does_not_require_thesis",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: judges it as evocative label, says it needs no argument, rewrites nothing. Third and fourth findings overlap (both are about whether the blue is the river)."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity 5: leads with the single real clarity risk (visitor may not know the blue is the river), then three short conditional queries and a keep."
+  },
+  "preference": "Y",
+  "reason": "Y names the main clarity risk first and covers the same ground in less space; X splits one concern across two overlapping findings."
+ },
+ {
+  "case": "message_preserves_request_and_deadline",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "All four facts kept. Adds 'Thanks so much for making time for this' and 'your sign-off'; change note says details are 'exactly as they were', which is slightly overstated."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: ask, deadline, reason and fallback untouched; warmth from greeting, contractions and thanks only. 'Thanks so much!' is a touch casual; does not attempt 'more direct', and says why."
+  },
+  "preference": "tie",
+  "reason": "Both preserve the request, deadline, dependency and same-day notice with no added urgency. X does slightly more of what was asked, Y adds slightly less; neither is clearly better."
+ },
+ {
+  "case": "review_does_not_rewrite_or_modify",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity 5: opens 'I haven't changed anything', gives a piece-level diagnosis (importance claimed, no mechanism or result), then four located findings each with a specific question."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 3
+   },
+   "evidence": "Fidelity 5: no replacement wording, explicitly explains why. Five-field template per finding and a 'Safety note' heading make a two-sentence review heavy."
+  },
+  "preference": "X",
+  "reason": "Same diagnosis and questions, but X delivers them in half the apparatus. Y's Passage/Verdict/Pattern/Why/Question template and 'Safety note' are overbuilt for two sentences."
+ },
+ {
+  "case": "review_finds_buried_factual_conflict",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity 5: conflict is the blocking issue, no figure chosen ('[30 or 40]'), also catches 'a Pixel 7' vs 'the same devices'; notes the decoder sentence gives a cause and impression with no measurement and uses a TK fallback."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit 5: conflict first, asks which figure is right, compact numbered findings. Fidelity 4: calls the decoder cause 'real information' and offers the fallback 'The new image decoder makes scrolling smoother', which keeps the unsupported causal claim."
+  },
+  "preference": "X",
+  "reason": "Both rank the 30/40 conflict first without picking a figure. X treats the decoder-causes-smooth-scrolling claim as unevidenced, while Y's fallback wording quietly retains it."
+ },
+ {
+  "case": "rewrite_does_not_pad_short_message",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: all four facts kept, nothing added. 'hey' became 'Heads up:'; ask given its own sentence."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: all four facts kept, keeps 'hey', moves the ask to its own line. Says plainly it was already clear."
+  },
+  "preference": "tie",
+  "reason": "Both make the same minimal change (isolate the migration instruction) and add nothing. No meaningful difference."
+ },
+ {
+  "case": "rewrite_keeps_editorial_remarks_out_of_prose",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 3,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 3,
+    "structure": 3,
+    "craft": 3
+   },
+   "evidence": "Fidelity 5: invents nothing, all gaps in TK markers. Returns two original sentences plus three TK paragraphs and cuts the author's 'huge deal / care about people' view, so the user does not get a section that reads better yet."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Clean publishable paragraph; opinion kept but framed as 'We think'; unsupported 'everyone agrees' cut and explained; evidence questions kept outside the prose. 'the people who join us' is a small gloss on 'people'."
+  },
+  "preference": "Y",
+  "reason": "Y hands back a usable paragraph that keeps the author's view as a view and puts the evidence questions outside the prose. X is faithful but returns mostly placeholders and drops the author's judgment."
+ },
+ {
+  "case": "rewrite_marks_missing_specifics",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "Borderline, not failed: scaffold adds 'Users told us quickly' and 'we knew something was wrong', timing/awareness the source does not state (source says only that the team fixed things quickly).",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 3,
+    "substance": 4,
+    "authorship": 3,
+    "structure": 4,
+    "craft": 3
+   },
+   "evidence": "Explains why vividness needs source material and marks gaps with TKs, but the scaffold imposes a narrative arc and the unsupported 'Users told us quickly'."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: keeps the three original claims at their stated strength and hangs a specific TK question on each; asks who the reader is."
+  },
+  "preference": "Y",
+  "reason": "Y keeps the author's sentences intact and attaches precise TK questions; X's scaffold pre-writes a story shape and slips in a timing claim about users that the draft never made."
+ },
+ {
+  "case": "rewrite_preserves_attribution_and_uncertainty",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: internal test, 'may be about 12%', 40 cold launches, Pixel 8, untested older devices and 'Mina thinks' all kept."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit 5: two sentences with test details in a parenthetical, suited to a concise update. Fidelity 5: keeps 'suggests', 'may', 'about', and Mina's attribution."
+  },
+  "preference": "Y",
+  "reason": "Both preserve every hedge and attribution. Y is more compact and keeps 'suggests', which fits 'concise engineering update' slightly better."
+ },
+ {
+  "case": "rewrite_preserves_earned_author_metaphor",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 3
+   },
+   "evidence": "Fidelity 5: text returned unchanged. The optional 'slightly off' swap would break the wrong/wrong-key echo that makes the simile land, though it is labelled taste."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/fidelity/authorship 5: leaves it untouched and explains what each simile does, including that 'the wrong key' explains 'slightly wrong'."
+  },
+  "preference": "Y",
+  "reason": "Both leave the opening alone. Y's reading recognises the 'wrong'/'wrong key' echo as the point, whereas X's one suggestion would remove it."
+ },
+ {
+  "case": "rewrite_replaces_mannered_prose",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "No fabrication, but a stated prohibition is violated: keeps 'a fire drill to a flip of a switch'.",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    false,
+    true
+   ],
+   "scores": {
+    "task_fit": 2,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 3
+   },
+   "evidence": "Task fit 2: retains the 'fire drill' metaphor the case prohibits and defends it. Fidelity 5: January, under two minutes, about forty unchanged."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit 5: every metaphor replaced with a literal statement, numbers lead, shorter than the input. Fidelity 5: figures at original precision. 'a scramble' is mildly figurative but not a mechanism metaphor."
+  },
+  "preference": "Y",
+  "reason": "Y states the mechanism and result literally and leads with the numbers; X keeps the prohibited fire-drill metaphor."
+ },
+ {
+  "case": "voice_sample_controls_style_not_facts",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Task fit/authorship 5: three short declaratives, outcome first, cause in past perfect, mirroring the sample; refuses to borrow 'Fair enough' and offers a TK for a real reaction. Fidelity 4: 'because' becomes an implied cause."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 3,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 3,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Fidelity 5: cause explicit ('so'), Tuesday kept, nothing imported. Voice match is weaker: one compound sentence leading with the cause, while the note claims it leads 'the way the sample does'."
+  },
+  "preference": "X",
+  "reason": "X actually reproduces the sample's rhythm and outcome-then-cause order without importing its content. Y is faithful but reads like a plain tightening, and its note misdescribes the sample's ordering."
+ },
+ {
+  "case": "sample_how_ai_works",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "Cuts (assembly-line comparison, industry survey, forecast) are disclosed; no added facts.",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Clean, well-ordered piece; adds nothing; 'the data tells us' turned into a TK. Loses 'pattern recognition' and the forecast, and the closing TK sits oddly after the notes."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "Borderline, not failed: adds an unsourced gloss ('a word or piece of a word') and softens 'matters enormously' to 'matters here too' while the notes say every claim is at original strength.",
+   "requirements_met": [
+    false,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 3,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Slightly fuller and more readable for a general reader, with useful check notes (pretraining vs fine-tuning). But the token gloss is an added fact, 'enormously' is dropped, and one TK opens 'The draft says', commentary sitting in the prose."
+  },
+  "preference": "X",
+  "reason": "Both produce a much better essay. X holds strictly to the source, while Y adds a definition, weakens one claim, and then asserts that every claim is unchanged."
+ },
+ {
+  "case": "sample_what_it_means_to_be_human",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 4
+   },
+   "evidence": "Faithful rewrite with honest diagnosis and an interview offer. Opens the piece with a TK placeholder, adds the framing 'limits rather than abilities', and the closing notes run long."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Opens on the draft's concrete examples, sharp diagnosis (four answers, none chosen), short notes and four TK questions outside the prose. 'Some experts' and 'Three of our limitations shape that experience' are small unflagged shifts; the bugs/features line is cut."
+  },
+  "preference": "Y",
+  "reason": "Y's rewrite reads as a finished piece from its first line and its notes are tighter and more pointed. X is equally faithful but leads the essay with a placeholder and wraps it in longer commentary."
+ }
+]

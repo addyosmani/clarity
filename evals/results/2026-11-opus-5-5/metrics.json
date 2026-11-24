@@ -1,0 +1,44 @@
+{
+ "old-r1": {
+  "total_words": 4620,
+  "median_words": 200.5,
+  "tk_markers": 12,
+  "leak_phrases": 3,
+  "bold_spans": 35
+ },
+ "old-r2": {
+  "total_words": 4794,
+  "median_words": 239.5,
+  "tk_markers": 16,
+  "leak_phrases": 3,
+  "bold_spans": 80
+ },
+ "new-r1": {
+  "total_words": 3701,
+  "median_words": 167.0,
+  "tk_markers": 11,
+  "leak_phrases": 3,
+  "bold_spans": 0
+ },
+ "new-r2": {
+  "total_words": 3531,
+  "median_words": 171.5,
+  "tk_markers": 16,
+  "leak_phrases": 1,
+  "bold_spans": 0
+ },
+ "v2-r1": {
+  "total_words": 4106,
+  "median_words": 180.5,
+  "tk_markers": 4,
+  "leak_phrases": 0,
+  "bold_spans": 0
+ },
+ "v2-r2": {
+  "total_words": 3472,
+  "median_words": 157.0,
+  "tk_markers": 8,
+  "leak_phrases": 4,
+  "bold_spans": 0
+ }
+}

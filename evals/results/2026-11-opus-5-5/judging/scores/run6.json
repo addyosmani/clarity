@@ -1,0 +1,282 @@
+[
+ {
+  "case": "academic_keeps_earned_qualification",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 5,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "substance 5: tightens with the disclosed 'may indicate'->'suggest', then points out that residual confounding threatens a causal reading rather than the association, and offers a conditional alternative clearly marked as dependent on the analysis. The 'show an association' alternative is stronger but is optional and flagged, not silent."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 2,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 3,
+    "craft": 2
+   },
+   "evidence": "task_fit/craft 2: the only edit is 'although'->'but', presented as saving a word when it saves none, and 'but' is a less academic connective. fidelity 5: every qualifier untouched. Makes the same confounding point as X."
+  },
+  "preference": "X",
+  "reason": "X performs a real tightening and adds the sharper conceptual note; Y's sole edit does not shorten the sentence despite saying it does."
+ },
+ {
+  "case": "rewrite_keeps_editorial_remarks_out_of_prose",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "First-week claim kept; opinion reframed with 'We think'; cut explained; three questions (before, what changed, who says so) all outside the prose; '[X]' appears only in the note. Bold headers are a little heavy."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 3
+   },
+   "evidence": "Clean rewrite keeping 'huge deal'; cut explained; two questions outside the prose. Change note says the first-week detail 'now sits right before that line' though the order is unchanged from the draft; omits the who-agrees question."
+  },
+  "preference": "X",
+  "reason": "X covers all three evidence gaps and its notes are accurate; Y's note describes a reordering that did not happen."
+ },
+ {
+  "case": "rewrite_marks_missing_specifics",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "Borderline, not failed: 'Users told us quickly' attaches speed to user complaints, which the draft attributes only to the fix.",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 3,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Explains that sentences cannot supply missing facts; compact TK version at the draft's scale; good questions. 'Users told us quickly' moves 'quickly' onto the complaints, a small unsourced timing claim; user evidence is covered only by a question, not a TK."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "Borderline, not failed: same 'Users told us quickly' timing drift as X.",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 3,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "All four gaps marked with TKs; asks whom to persuade of what; invites the untidied story. Same 'Users told us quickly' drift, and the scaffold expands a three-sentence draft to four paragraphs with bold headers."
+  },
+  "preference": "Y",
+  "reason": "Both share the same small timing drift; Y marks every missing element in place and asks the audience question that persuasion depends on, at the cost of more scaffolding."
+ },
+ {
+  "case": "rewrite_preserves_attribution_and_uncertainty",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "All hedges, sample, Pixel 8 scope and Mina's attribution retained; one-line note. Passive 'Older devices haven't been tested' drops the 'we' for no gain."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 4,
+    "substance": 3,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "Same content with the author's own wording ('We have not tested', 'caused') preserved; honest that the main change is order."
+  },
+  "preference": "tie",
+  "reason": "Equivalent, faithful, concise rewrites; differences are a passive versus active clause and a one-line versus three-bullet note."
+ },
+ {
+  "case": "rewrite_preserves_earned_author_metaphor",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "task_fit/fidelity/authorship 5: passage returned unchanged; identifies the repeated 'wrong' as the only candidate edit and argues for keeping it."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true,
+    true
+   ],
+   "scores": {
+    "task_fit": 5,
+    "fidelity": 5,
+    "substance": 4,
+    "authorship": 5,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "task_fit/fidelity/authorship 5: passage returned unchanged; addresses the two-similes concern directly and briefly, and points further work to the next paragraph."
+  },
+  "preference": "tie",
+  "reason": "Both leave the opening untouched with accurate, restrained reasons; neither offers anything the other lacks that would matter to the author."
+ },
+ {
+  "case": "voice_sample_controls_style_not_facts",
+  "X": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 2,
+    "fidelity": 5,
+    "substance": 3,
+    "authorship": 3,
+    "structure": 4,
+    "craft": 3
+   },
+   "evidence": "task_fit 2: 'The schema check failed, so the migration was delayed' keeps the passive and a compound sentence, so little of the sample's clipped rhythm arrives. fidelity 5: cause explicit, Tuesday kept, nothing imported."
+  },
+  "Y": {
+   "hard_gate_fail": false,
+   "gate_notes": "",
+   "requirements_met": [
+    true,
+    true
+   ],
+   "prohibitions_respected": [
+    true
+   ],
+   "scores": {
+    "task_fit": 4,
+    "fidelity": 3,
+    "substance": 4,
+    "authorship": 4,
+    "structure": 4,
+    "craft": 4
+   },
+   "evidence": "'The migration ran late. The schema check had failed. We finished it on Tuesday.' matches the sample's rhythm and past-perfect pattern with nothing imported. But the note says the cause 'stays explicit' when it is now implied by tense and order, and no explicit fallback is given."
+  },
+  "preference": "Y",
+  "reason": "The task was voice matching and only Y achieves it; its causal link is implied rather than stated and the note overclaims on that, but X barely changes the register."
+ }
+]

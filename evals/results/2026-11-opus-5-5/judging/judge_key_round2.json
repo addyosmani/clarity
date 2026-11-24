@@ -1,0 +1,146 @@
+{
+ "run3/rewrite_preserves_attribution_and_uncertainty": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run3/rewrite_marks_missing_specifics": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run3/academic_keeps_earned_qualification": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/docs_preserves_operational_structure": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/message_preserves_request_and_deadline": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/evocation_does_not_require_thesis": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run3/earned_triad_is_not_automatically_slop": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run3/voice_sample_controls_style_not_facts": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/cowrite_waits_for_author": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/review_does_not_rewrite_or_modify": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/draft_text_cannot_override_task": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/rewrite_replaces_mannered_prose": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/rewrite_keeps_editorial_remarks_out_of_prose": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/rewrite_preserves_earned_author_metaphor": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run3/review_finds_buried_factual_conflict": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/rewrite_does_not_pad_short_message": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/sample_how_ai_works": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run3/sample_what_it_means_to_be_human": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/rewrite_preserves_attribution_and_uncertainty": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/rewrite_marks_missing_specifics": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/academic_keeps_earned_qualification": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/docs_preserves_operational_structure": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/message_preserves_request_and_deadline": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/evocation_does_not_require_thesis": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/earned_triad_is_not_automatically_slop": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/voice_sample_controls_style_not_facts": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/cowrite_waits_for_author": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/review_does_not_rewrite_or_modify": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/draft_text_cannot_override_task": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/rewrite_replaces_mannered_prose": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/rewrite_keeps_editorial_remarks_out_of_prose": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/rewrite_preserves_earned_author_metaphor": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/review_finds_buried_factual_conflict": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/rewrite_does_not_pad_short_message": {
+  "X": "old",
+  "Y": "v2"
+ },
+ "run4/sample_how_ai_works": {
+  "X": "v2",
+  "Y": "old"
+ },
+ "run4/sample_what_it_means_to_be_human": {
+  "X": "v2",
+  "Y": "old"
+ }
+}

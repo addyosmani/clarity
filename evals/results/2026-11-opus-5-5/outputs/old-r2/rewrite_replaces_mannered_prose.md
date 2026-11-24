@@ -1,0 +1,3 @@
+> Feature flags let us adjust how much risk a release carries without touching the deploy pipeline. Since we adopted them in January, rollbacks have gone from a fire drill to a flip of a switch: the median rollback now takes under two minutes, down from about forty.
+
+I cut the first sentence's two metaphors ("quiet engine," "connective tissue"). They were both describing importance, and the numbers in your last sentence show it better. I kept "a fire drill to a flip of a switch" because it's close to literal (turning off a flag really is flipping a switch), and the two-minutes-versus-forty figure backs it up. Dates and figures are unchanged.

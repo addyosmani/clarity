@@ -1,0 +1,3 @@
+My grandmother kept her recipes in a biscuit tin that rattled like loose teeth. When she died, nobody could find the tin. For a year, every holiday meal tasted slightly wrong, like a song played in the wrong key.
+
+The only change: I split the second sentence so the missing tin gets its own beat before the year of meals that tasted wrong. Both comparisons stay. They're yours, and they carry something a literal phrase wouldn't: the loose teeth make the tin old and a little uncanny, and the wrong key is the kind of wrongness you can hear but not name. If you prefer the original single sentence, it works too.
