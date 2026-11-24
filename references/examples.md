@@ -16,19 +16,19 @@ aren't a process tweak, they're a mindset.
 </source>
 <rewrite>
 Last spring our team moved to smaller pull requests, and review turnaround dropped from roughly
-two days to about five hours.
-
-Code review is more than a gate for us. [TK: The draft calls it a conversation, a classroom,
-and a culture. Which one can you show with something that happened on your team?]
+two days to about five hours. Code review is more than a gate for us, and we now think of
+small pull requests as a way of working rather than a process change.
 </rewrite>
 <note>
 - Led with the one concrete result and kept "roughly" and "about".
-- Cut the metaphors, the "not just X" reframe, and the closing moral.
-- Did not explain why turnaround improved, because the draft never says. [TK: what changed in
-  practice, a size limit or a norm, and why do you think it worked?]
+- Cut the metaphors and "a testament to". Kept your view that small PRs are a way of working.
+- Questions that would make this worth reading: what changed in practice, a size limit or a
+  norm, and why do you think it worked? The draft calls review a conversation, a classroom,
+  and a culture; which one can you show with something that happened on your team?
 </note>
-<why>The source had one real fact under four flourishes. The rewrite is shorter because the
-substance is short, and the TK questions ask for exactly what would make it worth reading.</why>
+<why>The source had one real fact and one real opinion under four flourishes. The rewrite keeps
+both, reads as finished prose, and puts the questions where the author can answer them without
+editing around placeholders.</why>
 </example>
 
 <example>

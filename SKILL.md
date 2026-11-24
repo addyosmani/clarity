@@ -111,12 +111,18 @@ Read `references/edit.md` and `references/examples.md`.
 2. Name the largest problem. Missing substance, wrong register, weak order, and surface habits
    need different fixes, and fixing the surface of a hollow draft wastes the edit.
 3. Rewrite. Move material, merge paragraphs, cut whole sections, and replace mannered phrases
-   with literal ones when that serves the reader. Leave strong sentences alone.
+   with literal ones when that serves the reader. Leave strong sentences alone, but do the job
+   asked: a request to tighten or warm up a passage is not answered by returning it unchanged.
+   With a voice sample, match its rhythm and sentence shapes, not only its vocabulary.
 4. Read the result once as the intended reader and fix what snags. Then stop. Repeated
    smoothing flattens prose into one register.
 
-The rewrite contains only publishable prose. Editorial remarks such as "the source does not
-say why" belong in a `[TK]` marker or the chat note, never in the text the author will ship.
+The rewrite contains only publishable prose, and it should work even if the author answers
+none of your questions. Editorial remarks such as "the source does not say why" belong in the
+chat note. Put a `[TK]` inside the prose only where a missing fact would sit in the sentence,
+and keep questions about evidence, examples, or what changed in the note. The author's opinions
+and stance are source material: keep them as the author's view rather than cutting them as
+unsupported claims.
 
 Keep the rewrite no longer than the source unless the user asked for expansion. Most good
 edits come out 10 to 40 percent shorter. If the draft is hollow, say so in two or three

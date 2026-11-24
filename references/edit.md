@@ -60,7 +60,7 @@ one visible subject carries it and the accumulation is the point.
 
 An anecdote with the grammar of an example and the content of an abstraction: "a package once
 caused a security problem." Which package, what happened, how was it caught? If the source
-does not say, cut it or mark `[TK]`. Never fill it in. Use the kind of concreteness the
+does not say, cut it, keep the plain version, or ask in the note. Never fill it in. Use the kind of concreteness the
 register needs: names and numbers for verifiable claims, images for evocation.
 
 ### Vague attribution and false precision
