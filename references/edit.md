@@ -1,158 +1,146 @@
 # Editing guide
 
-Use this for rewrites and as the pattern reference during reviews. Read the passage before
-classifying a pattern. A familiar construction is not a defect when the surrounding prose earns
-it or the medium requires it.
+Use this for rewrites, and as the pattern vocabulary during reviews. Every pattern below is a
+reason to look closely, not a verdict. A familiar construction is fine when the surrounding
+prose earns it or the medium requires it, so read the passage before naming anything.
 
 ## Order of work
 
-Fix problems in this order:
+1. **Truth and scope.** Inventory claims, attributions, uncertainty, numbers, quotations,
+   links, conditions, and required structure. These are protected.
+2. **Substance.** Find the real point and the material only this author supplied. If it is
+   missing, ask or mark `[TK]`; no sentence-level edit can supply it.
+3. **Order.** Make each paragraph follow from the last through cause, contrast, sequence,
+   example, or consequence. Move, merge, and cut as far as the request permits.
+4. **Sentences.** Replace inflated, mannered, or formulaic phrasing with the plain statement
+   underneath it.
+5. **Craft.** Put back any warmth, image, stance, or rhythm the subtraction removed.
 
-1. **Truth and scope.** Inventory claims, attribution, uncertainty, examples, citations, links,
-   conditions, quotations, redactions, and required structure. These are protected.
-2. **Substance.** Identify the real outcome or point. In authored long-form work, find the
-   source material only this author supplied. If it is absent, ask or label the limitation.
-3. **Development.** Make paragraphs depend on one another through cause, contrast, sequence,
-   qualification, example, or consequence. Restructure only as much as the request permits.
-4. **Sentences.** Remove inflated, repetitive, or formulaic machinery while preserving useful
-   voice and medium conventions.
-5. **Craft.** Restore concrete material, stance, warmth, or rhythm if editing made the piece
-   colder or flatter.
+## What the finished prose sounds like
 
-## High-value diagnoses
+Literal where a literal phrase exists. Specific enough to be checked. Sentences that mostly
+carry one idea, with variation that follows the thought rather than a rhythm quota. Paragraph
+breaks where the reader needs a breath. Named actors. Relations stated with `because`,
+`although`, `so`, or `which` when the logic matters. An ending that stops on the last useful
+thought. And above all, the author's own vocabulary and temperament, not a house voice.
+
+## Diagnoses
 
 ### Importance without mechanism
 
-The sentence claims magnitude instead of showing what happens.
+The sentence claims weight instead of showing what happens: `pivotal`, `crucial`,
+`transformative`, `a shift`, `a testament to`, `plays a key role`, `underscores`.
 
-```txt
-Watch: pivotal, crucial, transformative, underscores the importance, represents a shift,
-       testament to, broader trend, plays a key role
-Test:  remove the emphasis. Does the remaining claim name an actor, mechanism, result, or limit?
-Fix:   state the supported mechanism and let the reader judge its importance.
-```
+Test: delete the emphasis. Does what remains name an actor, a mechanism, a result, or a limit?
+Fix: state the supported mechanism and let the reader judge the importance. Keep an evaluative
+word when the same passage supplies the evidence that earns it.
 
-Keep an evaluative word when the same passage supplies the evidence that earns it. `Robust`
-belongs in an engineering sentence that names the failure handling; it does not belong in
-`a robust approach` with no mechanism.
+### Mannered prose
+
+Metaphor and flourish stand in for a direct statement: `a dial worth turning` for a parameter
+worth varying, `this point earns its keep` for this point still matters, `the quiet engine
+of`, `load-bearing`, `muscle memory`, `the connective tissue`. These phrases display the writer
+rather than convey the idea, they make the reader translate, and they import connotations the
+writer never chose. Current models produce this more than the old stock phrases.
+
+Fix: say what you mean. When a literal phrase is available, use it. Keep a figure only when it
+carries something the literal version cannot, such as an image in an evocation or a
+comparison that genuinely explains a mechanism to a newcomer, and when it is the author's own.
+
+### Density
+
+Long sentences chained with commas, semicolons, and dashes, and paragraphs with no break, so
+the reader has to hold several ideas at once. The grammar is correct and the reading is slow.
+
+Fix: give each sentence one job. Break where the subject changes or a second claim starts.
+Start a new paragraph when the reader's question changes. Keep a long cumulative sentence when
+one visible subject carries it and the accumulation is the point.
 
 ### Specific-looking vagueness
 
-An anecdote can have the grammar of an example and the content of an abstraction: “a package
-once caused a security problem.” Ask which package, what happened, and how it was caught. If the
-source does not contain the answer, use `[TK]` or cut the anecdote. Never fill the gap yourself.
-
-Dates, names, and citations make claims verifiable. Images make a reader present. Use the kind
-of concreteness the register needs; do not add decorative facts to satisfy a density target.
+An anecdote with the grammar of an example and the content of an abstraction: "a package once
+caused a security problem." Which package, what happened, how was it caught? If the source
+does not say, cut it or mark `[TK]`. Never fill it in. Use the kind of concreteness the
+register needs: names and numbers for verifiable claims, images for evocation.
 
 ### Vague attribution and false precision
 
-```txt
-Watch: experts argue, studies show, observers note, industry reports suggest
-Fix:   name the supplied source, preserve explicit uncertainty, ask for it, or cut the claim.
-```
-
-Do not convert association into causation, `may` into `will`, `some` into `most`, or a vendor's
-claim into narrator fact. A more confident sentence is not automatically a clearer one.
+`Experts argue`, `studies show`, `many teams find`. Name the supplied source, keep the stated
+uncertainty, ask, or cut. Never turn association into causation, `may` into `will`, `some`
+into `most`, or a vendor's claim into narrator fact.
 
 ### Formula carrying the argument
 
-Common forms include `not X but Y`, balanced threes, repeated short punchlines, fake questions,
-and topic-sentence/explanation/zinger paragraphs.
+`Not X, but Y` reframes. `It's not X. It's Y.` A colon that withholds the point for a reveal.
+Balanced threes. Questions the writer immediately answers. Paragraphs that end on a short
+quotable line.
 
-Run two tests:
-
-1. **Flatten test:** state the claim without the cadence. If nothing specific remains, the
-   formula was doing the missing reasoning's work.
-2. **Relation test:** restate the implied connection using `because`, `although`, `when`, `if`,
-   `which`, or `so`. If doing so requires inventing a relation, the original only suggested one.
-
-Keep an earned contrast, concrete three-item list, short sentence, fragment, or memorable line.
-Change repeated use or unsupported performance, not the device itself.
+Run two tests. Flatten: state the claim without the cadence; if nothing specific is left, the
+formula was doing the reasoning's job. Relate: restate the implied link with `because`,
+`although`, `when`, `if`, or `so`; if that requires inventing the link, the original only
+gestured at one. Keep an earned contrast, a concrete list of three, or a closing line the
+paragraph built. Change the repetition, not every instance.
 
 ### Abstract actors
 
-Decisions do not decide and data does not speak. Name the person, team, system, or documented
-process when that makes the action clearer. Passive voice remains correct when the actor is
-unknown, irrelevant, deliberately protected, or less important than the object.
+Decisions do not decide and data does not speak. Name the person, team, or system when that
+makes the action clearer. Passive voice is right when the actor is unknown, irrelevant, or
+deliberately protected.
 
 ### Structural regularity
 
-Inspect the piece's dominant shape rather than hunting isolated words:
+Look at the shape of the whole piece: sections of identical length and internal order,
+paragraphs that could swap places, headings doing all the organizing, every example followed by
+its moral, a conclusion that recaps or widens into optimism. Fix the dominant problem by
+letting the most important section carry more weight, merging thin ones, naming a relation at
+a weak join, or stopping at the last concrete consequence. Do not add tangents or random
+sentence lengths to look irregular.
 
-- sections with identical length and internal order;
-- paragraphs that can trade places without changing the argument;
-- headings doing all the organizing;
-- every example interpreted for the reader;
-- every paragraph ending on a line built to be quoted;
-- a conclusion that recaps or widens into generic optimism.
+### Leaked commentary and defensive hedging
 
-Fix only the dominant problem. Move or combine material, let one section carry more weight,
-name the relation at a weak join, or stop at the last concrete consequence. Do not introduce a
-random tangent, unresolved thread, or sentence-length wobble merely to look irregular.
+Remarks about the edit inside the prose ("the draft does not specify", "this section should not
+pretend"), qualifiers stacked to protect the writer rather than inform the reader, and caveat
+paragraphs that repeat the scope. Move editorial remarks to `[TK]` or the chat note. Keep a
+qualifier that states real uncertainty once, where it applies.
 
 ### Surface residue
 
 Usually remove:
 
 ```txt
-Chatbot wrapper       Certainly, Great question, Here is..., I hope this helps, Let me know if
-Meta narration        Let's dive in, In this section, As we will see, Without further ado
-Empty emphasis        It is important to note, At its core, The real question is
-Prestige vocabulary  delve, tapestry, landscape, pivotal, seamless, groundbreaking, unlock
-Decorative tails      highlighting..., underscoring..., fostering..., reflecting...
-Generic endings       In conclusion, Ultimately, Looking ahead, The future belongs to...
+Chatbot wrapper    Certainly, Great question, Here is..., I hope this helps, Let me know if
+Meta narration     Let's dive in, In this section, As we will see, Here's the thing
+Empty emphasis     It is important to note, At its core, The real question is, Make no mistake
+Prestige words     delve, tapestry, landscape, realm, seamless, unlock, elevate, navigate
+Decorative tails   ..., highlighting X / underscoring Y / fostering Z / reflecting W
+Generic endings    In conclusion, Ultimately, Looking ahead, The future belongs to
 ```
 
-Treat the list as a search aid, not a ban. Keep quoted text, proper names, terms of art, and an
-ordinary word used accurately. Do not replace one watched synonym with another; rewrite the
-claim or leave it alone.
+Treat the list as a search aid, not a ban. Keep quotations, names, terms of art, and words used
+accurately. Do not swap one listed word for its synonym; rewrite the claim or leave it.
 
-Formatting can also reveal default assistant behavior: unnecessary bold, bold-label bullet
-lists, decorative emoji, title-case headings against house style, and a heading immediately
-restated by its first sentence. Preserve formatting that supports scanning, accessibility, or
-the requested medium.
+Formatting can be residue too: bold scattered through prose, bold-label bullets for ideas that
+want a paragraph, headings on a 300-word piece, emoji. Keep formatting that helps the reader
+scan, act, or navigate.
 
-## Preserve human material
+## Protect what is already human
 
-Protect details and choices an author could defend:
-
-- an unusual checkable detail;
-- a real aside, self-correction, mixed feeling, or unresolved doubt;
-- deliberate repetition of the right ordinary word;
-- trade language, dated references, or a slightly surprising phrase that fits the author;
-- sentence-length variation produced by the thought;
-- an earned joke, contrast, rhythmic series, or closing beat.
-
-Do not insert these as “human signals.” Existing texture can be preserved; invented texture is
-performance.
+Leave in place an unusual checkable detail, a real aside or self-correction, a mixed feeling, a
+deliberately repeated plain word, trade slang, a dated reference, a joke that lands, and
+sentence variety the thought produced. Never insert these as signals. Existing texture is the
+author's; added texture is performance.
 
 ## Put craft back
 
-After subtraction, ask:
-
-```txt
-Can the reader see, hear, or feel anything where the piece most needs weight?
-Does evaluative writing reveal what the writer wants, prefers, fears, or doubts?
-Does the syntax express the relationship between thoughts?
-Did the edit remove warmth, humor, or a memorable line that the surrounding prose earned?
-```
-
-Add only material supported by the source. For a hollow passage, a precise `[TK]` question is a
-better edit than model-generated color.
+Subtraction alone leaves prose correct and cold. After cutting, look at the passage that needs
+the most weight and ask whether the reader can see or hear anything there, whether the author's
+stance is visible, whether the syntax carries the relation between ideas, and whether the edit
+removed warmth or a line the draft had earned. Restore only what the source supports. Where
+the piece needs material the source lacks, a precise `[TK]` question is the better edit.
 
 ## Rewrite check
 
-Compare the finished text with the source:
-
-- Every factual claim, number, quotation, citation, attribution, condition, and link survives
-  with the same force.
-- No new personal experience, preference, source, metric, or causal claim appeared.
-- The rewrite does not reproduce the pattern it criticized under different punctuation.
-- The medium still works: procedures scan, warnings remain visible, emails state the ask, and
-  reference material remains retrievable.
-- The strongest original sentence was left alone unless changing it solved a real problem.
-- The ending stops on the last useful thought.
-
-If a rewrite fails one of these checks, repair it once. Do not keep iterating until every
-sentence shares the same polished register.
+Compare the finished text with the source once. Every claim, number, attribution, condition,
+and link survives at the same strength. Nothing new appeared. The rewrite does not repeat the
+pattern it removed in new punctuation. The medium still works. The best original sentence is
+still there unless changing it solved a real problem. Fix what fails, then stop.

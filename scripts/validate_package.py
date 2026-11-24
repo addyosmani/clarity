@@ -17,6 +17,7 @@ RUNTIME_FILES = [
     ROOT / "references" / "longform.md",
     ROOT / "references" / "medium.md",
     ROOT / "references" / "review.md",
+    ROOT / "references" / "examples.md",
 ]
 REQUIRED_FILES = RUNTIME_FILES + [
     ROOT / "commands" / "clarity-interview.md",
@@ -35,6 +36,12 @@ RETIRED_REFERENCES = {
     "references/craft.md",
     "references/critique.md",
     "references/tells.md",
+}
+MODE_BUDGET = 5000
+MODE_LOADS = {
+    "co-write": ["interview.md", "examples.md"],
+    "rewrite": ["edit.md", "examples.md"],
+    "review": ["review.md", "edit.md"],
 }
 REQUIRED_CATEGORIES = {
     "factual_fidelity",
@@ -72,15 +79,20 @@ def main() -> int:
         fail("cannot measure runtime because a runtime file is missing", failures)
     else:
         root_words = words(ROOT / "SKILL.md")
-        runtime_words = sum(words(path) for path in RUNTIME_FILES)
         if root_words > 1500:
             fail(f"SKILL.md is {root_words} words; budget is 1500", failures)
         else:
             passed(f"SKILL.md is {root_words} words (budget 1500)")
-        if runtime_words > 5000:
-            fail(f"runtime is {runtime_words} words; budget is 5000", failures)
-        else:
-            passed(f"runtime is {runtime_words} words (budget 5000)")
+        # The skill loads references per mode, so the budget that matters is the
+        # most an agent can load for one request: a mode plus both optional layers.
+        optional = ["longform.md", "medium.md"]
+        for mode, refs in MODE_LOADS.items():
+            paths = [ROOT / "SKILL.md"] + [ROOT / "references" / r for r in refs + optional]
+            load = sum(words(path) for path in paths)
+            if load > MODE_BUDGET:
+                fail(f"{mode} worst-case load is {load} words; budget is {MODE_BUDGET}", failures)
+            else:
+                passed(f"{mode} worst-case load is {load} words (budget {MODE_BUDGET})")
 
     skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
     if not re.search(r"^---\n.*?^name:\s*clarity\s*$.*?^---$", skill, re.M | re.S):
@@ -89,6 +101,15 @@ def main() -> int:
         fail("SKILL.md metadata.version is missing or not semantic", failures)
     else:
         passed("SKILL.md frontmatter includes name and semantic version")
+
+    unrouted = [
+        path.name for path in RUNTIME_FILES[1:]
+        if f"references/{path.name}" not in skill
+    ]
+    if unrouted:
+        fail(f"SKILL.md never routes to: {', '.join(unrouted)}", failures)
+    else:
+        passed("SKILL.md routes to every runtime reference")
 
     searchable = [ROOT / "SKILL.md", ROOT / "README.md", *ROOT.glob("commands/*.md")]
     retired_hits = []

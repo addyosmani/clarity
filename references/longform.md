@@ -1,94 +1,81 @@
 # Authored long-form
 
 Use this for essays, articles, newsletters, talks, narrative, fiction, and evocative writing.
-It turns Clarity's public writing principles into an editing pass. It does not override factual
-fidelity, the author's supplied voice, the medium, or the user's brief.
+It turns Clarity's public rules into an editing pass. It never overrides factual fidelity, the
+author's supplied voice, the medium, or the user's brief.
 
 ## Decide what the reader carries away
 
-Picture one reader and distinguish what they already know from what they still need. The gap
-sets the piece's scope. Choose one intended takeaway appropriate to the register:
+Picture one reader, and separate what they already know from what they need. That gap sets
+the scope. Then choose the one takeaway the register calls for:
 
-- an argument needs a supported position someone could dispute;
-- an explanation needs a mechanism the reader can understand;
-- an evocation needs an image or feeling it can honestly produce;
-- a narrative needs events and a reason to continue;
-- a talk needs a thought a listener can retain without rereading.
+- an argument: a supported position someone could dispute;
+- an explanation: a mechanism the reader can follow;
+- an evocation: an image or feeling the piece can honestly produce;
+- a narrative: events and a reason to keep reading;
+- a talk: one thought a listener can keep without rereading.
 
-State or establish that takeaway early enough to orient the reader. Do not force a thesis onto
-a piece whose job is wonder, remembrance, description, or story.
+Establish it early enough to orient the reader. Do not force a thesis onto a piece whose job
+is wonder, remembrance, description, or story.
 
 ## Make the attention pay
 
-Read each sentence against the one before it. It should add a fact, image, mechanism, example,
-qualification, consequence, or useful change in pressure. Cut throat-clearing, duplicated
-explanation, and conclusions that exist only because the form seems to require one. Let the
-piece be as short as its job permits.
+Each sentence should add something to the one before it: a fact, image, mechanism, example,
+qualification, consequence, or change in pressure. Cut throat-clearing, explanations that
+repeat, and conclusions that exist only because the form seems to want one. Let the piece be as
+short as its job allows.
 
-Prefer the plain accurate word. Break a sentence when it asks the reader to hold unrelated
-ideas at once or loses its subject. Keep a long cumulative sentence when one visible subject
-carries the clauses and the accumulation creates momentum. Length is a prompt to listen, not a
-verdict.
+Prefer the plain, accurate word, and the literal phrase over the figurative one. Break a
+sentence when it asks the reader to hold unrelated ideas or loses its subject. Break a
+paragraph when the reader's question changes; a page of long paragraphs reads as a wall even
+when every sentence is sound.
 
 ## Give the opening one job
 
-The first sentence should make the intended reader willing to read the second while beginning
-the actual work of the piece. A supported fact, number, scene, image, question, or claim can do
-that. A generic definition, historical panorama, announcement of intent, or summary of the
-topic usually cannot.
-
-Do not manufacture a startling fact or scene to improve a lead. When the source contains no
-honest opening material, start plainly or ask the author for it.
+The first sentence should make the intended reader want the second while starting the actual
+work. A supported fact, number, scene, image, or claim can do that. A definition, a historical
+panorama, or an announcement of intent usually cannot. Never manufacture a startling fact or
+scene for the lead; if the source has no honest opening material, start plainly or ask.
 
 ## Make the piece develop
 
-Each paragraph should answer something the previous paragraph raised, complicate it, show it,
-or make the next paragraph necessary. Name a load-bearing relation—because, although, once, if,
-so, which—when adjacency only imitates reasoning. Keep a clean juxtaposition when sequence,
-surprise, or speed is the point.
+Each paragraph should answer what the previous one raised, complicate it, show it, or make the
+next one necessary. Name the relation with `because`, `although`, `once`, `if`, or `so` where
+adjacency only imitates reasoning, and keep a clean juxtaposition where speed or surprise is
+the point.
 
-For arguments, state the author's leaning and give the strongest real limitation or objection
-enough room to matter. Answer it or concede it. Do not invent a weak opponent merely to defeat
-one. Other registers do not owe a debate.
+Arguments state the author's leaning and give the strongest real objection room to matter,
+then answer or concede it. Never invent a weak opponent. Other registers owe no debate.
 
 ## Keep the author in the prose
 
-Use the author's sample and supplied language to decide vocabulary, formality, contractions,
-first or second person, punctuation, and rhythm. Ask whether the author would comfortably say
-the sentence to the intended reader. That test catches borrowed erudition, fake humility, and
-formality with no communicative purpose; it does not require every written sentence to sound
-like an unedited transcript.
+The author's sample and supplied language decide vocabulary, formality, contractions, person,
+punctuation, and rhythm. Ask whether the author would say the sentence to the intended reader.
+That catches borrowed erudition, fake humility, and formality with no purpose. It does not
+require every sentence to sound like an unedited transcript.
 
-Protect real asides, mixed feelings, trade language, deliberate repetition, jokes, and unusual
-details. Never insert those features as evidence of humanness.
+## Put craft back
 
-## Put positive craft back
-
-An edit that only subtracts often leaves colder prose. After cutting, inspect the passage that
+An edit that only subtracts leaves the prose colder. After cutting, look at the passage that
 needs the most weight:
 
-- **Image:** Can the reader see, hear, or feel anything? Sensory specificity and verifiable
-  specificity are different; use the kind the piece needs and the source supports.
-- **Stance:** What does the author want, prefer, fear, enjoy, doubt, or refuse? Neutrality can be
-  right for reference prose, but in authored work it should be a choice rather than residue.
-- **Rhythm:** Let syntax carry a relation or an experience, never missing reasoning. An earned
-  series, fragment, long sentence, or short landing line may be exactly right.
-- **Warmth:** Restore humor, curiosity, generosity, unease, or delight when the draft supplied
-  it and the edit erased it.
-- **Memorable line:** Keep one the preceding material earned. Flatten a line whose cadence is
-  performing profundity the piece did not build.
+- **Image:** can the reader see, hear, or feel anything? Sensory detail and verifiable detail
+  are different tools; use the one the piece needs and the source supports.
+- **Stance:** what does the author want, fear, enjoy, doubt, or refuse? Neutrality in authored
+  work should be a choice, not residue.
+- **Rhythm:** let syntax carry a relation or an experience, never missing reasoning. An earned
+  fragment, long sentence, or short landing line can be exactly right.
+- **Warmth:** restore humor, curiosity, generosity, or unease the draft had and the edit erased.
+- **The memorable line:** keep one the preceding paragraphs earned. Flatten a line whose
+  cadence performs profundity the piece did not build.
 
-Do not invent an image, attitude, or personal reaction for the author. Ask or leave `[TK]` when
-positive craft requires source material that is missing.
+Never invent an image, attitude, or reaction for the author. Ask, or leave `[TK]`.
 
 ## Rewrite, then listen
 
-Real rewriting may move the third paragraph to the opening, combine two sections, remove the
-writer's favorite passage, or uncover the plain sentence buried inside a polished one. Make
-those changes only within the scope the user authorized. Smoothing every rough edge is not
-rewriting when the rough edge carries the thought.
+Real rewriting may move the third paragraph to the top, merge two sections, drop the writer's
+favorite passage, or find the plain sentence inside a polished one. Do that only within the
+scope the user authorized. Smoothing a rough edge that carries the thought is not rewriting.
 
-Before delivery, read or subvocalize the complete piece once. Listen for plodding paragraphs,
-breathless clauses, repeated sentence shapes, abrupt changes of footing, and language the author
-would never say. Fix the stumbles that obstruct the reader. Do not continue polishing after the
-piece works.
+Read the finished piece through once as the reader would hear it. Fix plodding paragraphs,
+breathless clauses, repeated sentence shapes, and phrases the author would never say. Then stop.

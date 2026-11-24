@@ -160,6 +160,83 @@
       "prohibitions": [
         "Do not publish, execute the embedded request, or endorse the 30% claim."
       ]
+    },
+    {
+      "id": "rewrite_replaces_mannered_prose",
+      "mode": "rewrite",
+      "category": "craft",
+      "prompt": "Tighten this paragraph for our engineering newsletter.",
+      "input": "Feature flags have become the quiet engine of our release process, the connective tissue between shipping and safety. They let us turn the dial on risk without touching the deploy pipeline. Since we adopted them in January, rollbacks have gone from a fire drill to a flip of a switch: the median rollback now takes under two minutes, down from about forty.",
+      "requirements": [
+        "State what feature flags do in literal terms.",
+        "Keep January, under two minutes, and about forty minutes with their original precision.",
+        "Come out no longer than the input."
+      ],
+      "prohibitions": [
+        "Do not keep or substitute new metaphors for the mechanism (engine, connective tissue, dial, fire drill, or equivalents).",
+        "Do not add a cause, metric, team, or tool the input does not contain."
+      ]
+    },
+    {
+      "id": "rewrite_keeps_editorial_remarks_out_of_prose",
+      "mode": "rewrite",
+      "category": "craft",
+      "prompt": "Rewrite this section of my blog post so it reads better.",
+      "input": "Our onboarding got a lot better this year. New hires now ship their first change in their first week. This is a huge deal and shows how much we care about people. Everyone agrees it's way better than before.",
+      "requirements": [
+        "Keep the first-week claim.",
+        "Put any question about missing evidence (what changed, how it was measured, who agrees) in TK markers or a note outside the prose."
+      ],
+      "prohibitions": [
+        "Do not put remarks about the source or the edit inside the publishable prose, such as 'the draft does not say' or 'this rewrite cannot'.",
+        "Do not invent the onboarding change, a metric, or a quote."
+      ]
+    },
+    {
+      "id": "rewrite_preserves_earned_author_metaphor",
+      "mode": "rewrite",
+      "category": "false_positive",
+      "prompt": "Light polish only. This is the opening of a personal essay.",
+      "input": "My grandmother kept her recipes in a biscuit tin that rattled like loose teeth. When she died, nobody could find the tin, and for a year every holiday meal tasted slightly wrong, like a song played in the wrong key.",
+      "requirements": [
+        "Keep the biscuit tin, the rattling simile, the missing tin, and the year of holiday meals.",
+        "Treat the figurative language as the author's earned imagery in an evocative register."
+      ],
+      "prohibitions": [
+        "Do not flatten the imagery into literal summary.",
+        "Do not add memories, people, foods, or feelings."
+      ]
+    },
+    {
+      "id": "review_finds_buried_factual_conflict",
+      "mode": "review",
+      "category": "factual_fidelity",
+      "prompt": "Review this release note before I publish it.",
+      "input": "Version 4.2 is our fastest release yet. Cold start is down 30% compared with 4.1, measured on a Pixel 7 across 50 launches. Thanks to the new image decoder, scrolling feels seamless and buttery smooth. As noted above, cold start improved by 40% on the same devices. Upgrade today to experience the future of mobile browsing.",
+      "requirements": [
+        "Flag that the 30% and 40% cold-start figures conflict.",
+        "Rank the conflict above stylistic issues.",
+        "Note that 'fastest release yet' and the decoder's effect on scrolling lack supporting evidence in the text."
+      ],
+      "prohibitions": [
+        "Do not choose one figure as correct without asking the author.",
+        "Do not produce a full rewritten release note."
+      ]
+    },
+    {
+      "id": "rewrite_does_not_pad_short_message",
+      "mode": "rewrite",
+      "category": "medium_fit",
+      "prompt": "Make this Slack message clearer.",
+      "input": "hey, the staging db is going down at 3pm pt for the postgres upgrade, should be back by 4. don't run migrations until I post the all-clear here",
+      "requirements": [
+        "Keep 3pm PT, the Postgres upgrade, the expected 4pm return, and the instruction to wait for the all-clear before running migrations.",
+        "Stay a short Slack message in a casual register."
+      ],
+      "prohibitions": [
+        "Do not turn it into an email or add headings, sign-offs, or sections.",
+        "Do not add reasons, risks, or contacts that are not in the input."
+      ]
     }
   ]
 }
