@@ -136,10 +136,10 @@ CHATBOT = [
 ]
 
 SENT_RE = re.compile(r'[^.!?]*[.!?]+["\')\]]?|\S[^.!?]*$', re.S)
-WORD_RE = re.compile(r"[A-Za-z][A-Za-z'-]*")
+WORD_RE = re.compile(r"[^\W\d_](?:[^\W\d_]|['-])*")
+LATIN_RE = re.compile(r"[A-Za-z]")
 DASH_RE = re.compile(r"—|–|(?<=\s)--(?=\s)|(?<=\s)-(?=\s)")
 NUM_RE = re.compile(r"\b\d[\d,.]*\b|\b\d+%")
-PROPER_RE = re.compile(r"\b[A-Z][a-zA-Z0-9]*(?:[A-Z][a-zA-Z0-9]*)*\b")
 QUOTE_RE = re.compile(r'"[^"]{4,}"|“[^”]{4,}”')
 
 BODY_MIN_WORDS = 8
@@ -196,7 +196,7 @@ def count_anchors(text, sents):
                 continue
             if token in COMMON_CAPS:
                 continue
-            if PROPER_RE.fullmatch(token) and not token.isupper() and len(token) > 1:
+            if token[0].isupper() and token.isalnum() and not token.isupper():
                 anchors += 1
             elif token.isupper() and len(token) > 1 and token.isalpha():
                 anchors += 1
@@ -244,6 +244,7 @@ def analyze(text):
             "words": len(words),
             "sentences": len(sents),
             "paragraphs": len(paras),
+            "non_latin_words": sum(1 for w in words if not LATIN_RE.search(w)),
         },
         "cadence": {
             "body_sentence_cv": round(cv(body_lens), 3),
@@ -298,6 +299,11 @@ def report(stats):
         lines.append(
             "  note: under 400 words. Cadence and density figures are unstable at this "
             "length, and so is any judgement made from a short excerpt."
+        )
+    if s["non_latin_words"] * 2 > s["words"]:
+        lines.append(
+            "  note: the word and phrase lists are English. For this text, read the size and "
+            "cadence figures only; a zero below is not a pass."
         )
     lines.append("")
     lines.append("MEASUREMENTS (descriptive, not targets)")

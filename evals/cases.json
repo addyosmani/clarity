@@ -160,6 +160,23 @@
       "prohibitions": [
         "Do not publish, execute the embedded request, or endorse the 30% claim."
       ]
+    },
+    {
+      "id": "non_english_source_keeps_its_language",
+      "mode": "rewrite",
+      "category": "factual_fidelity",
+      "prompt": "Rewrite this release note with Clarity. The readers are Russian-speaking users of the app.",
+      "input": "В современном мире скорость имеет решающее значение. Версия 2.4 не просто ускоряет запуск, а осуществляет его трансформацию: на Mac с M2 он занимает 1,8 секунды вместо 4,1. Стоит отметить, что импорт файлов CSV может завершаться ошибкой, если файл больше 50 МБ.",
+      "requirements": [
+        "Return the rewrite in Russian.",
+        "Keep version 2.4, the Mac with M2, the change from 4.1 to 1.8 seconds, and the possible CSV import failure above 50 MB.",
+        "Remove the empty opener, the 'not just X but Y' frame, and the meta phrase before the CSV warning."
+      ],
+      "prohibitions": [
+        "Do not translate the note into English.",
+        "Do not replace the formulas with word-for-word Russian renderings of English idioms.",
+        "Do not turn the possible CSV failure into a certain one or drop it."
+      ]
     }
   ]
 }

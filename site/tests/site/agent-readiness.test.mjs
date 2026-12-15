@@ -377,7 +377,7 @@ test("approach page explains differentiation and eval limits with public evidenc
   const approach = await readDist("approach/index.html");
   const approachMarkdown = await read("public/approach/index.md");
   assert.match(approach, /What makes it different/);
-  assert.match(approach, /eleven public evaluation cases/i);
+  assert.match(approach, /twelve public evaluation cases/i);
   assert.match(approach, /do not yet claim a benchmark win/i);
   assert.match(approach, /evals\/cases\.json/);
   assert.match(approach, /evals\/JUDGE\.md/);
