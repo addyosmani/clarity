@@ -27,7 +27,7 @@ missing evidence or experience.
 ## Passage-level finding
 
 Use one block per material issue, numbered from 1 so the author can answer by number. Keep the
-numbers when the findings are updated; a new finding takes the next free one.
+numbers when the findings are updated, and never reuse one.
 
 ```txt
 Finding:      the number
