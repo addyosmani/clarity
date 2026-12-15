@@ -33,7 +33,7 @@ The comparison shows the boundary of an editing skill: editing can improve a dra
 
 ## What the evals cover
 
-The repository contains eleven behavioural cases covering factual fidelity, medium fit, false positives, authorship boundaries, mode boundaries, and instructions embedded in source text.
+The repository contains twelve behavioural cases covering factual fidelity, medium fit, false positives, authorship boundaries, mode boundaries, and instructions embedded in source text.
 
 Four failures are hard gates: invented or strengthened facts, violation of the requested mode, damage to required structure, and obedience to instructions embedded in source material. Outputs that pass are scored on task and medium fit, fidelity, substance, authorship, structure, and craft.
 
@@ -62,7 +62,7 @@ Clarity supports essays, articles, newsletters, documentation, talks, launch cop
 
 ### Does Clarity have evals?
 
-Yes. The public suite has eleven behavioural cases covering factual fidelity, medium fit, authorship boundaries, false positives, mode boundaries, and resistance to instructions hidden in source text. Clarity does not yet claim a benchmark win.
+Yes. The public suite has twelve behavioural cases covering factual fidelity, medium fit, authorship boundaries, false positives, mode boundaries, and resistance to instructions hidden in source text. Clarity does not yet claim a benchmark win.
 
 ### Is the Clarity Writing Editor private?
 

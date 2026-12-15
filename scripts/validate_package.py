@@ -8,6 +8,8 @@ import re
 import sys
 from pathlib import Path
 
+from prose_stats import analyze
+
 
 ROOT = Path(__file__).resolve().parent.parent
 RUNTIME_FILES = [
@@ -135,6 +137,13 @@ def main() -> int:
         fail(f"eval categories missing: {', '.join(missing_categories)}", failures)
     else:
         passed(f"{len(cases)} behavioral eval cases cover all required categories")
+
+    russian = analyze("Вчера Антон Петров проверил двенадцать файлов в Москве.")
+    counted = (russian["size"]["words"], russian["density"]["anchors_per_100"])
+    if counted != (8, 37.5):
+        fail(f"prose_stats.py counts (words, anchors per 100) {counted}; expected (8, 37.5)", failures)
+    else:
+        passed("prose_stats.py counts words and names in a non-Latin script")
 
     if failures:
         print(f"\n{len(failures)} validation failure(s)")
