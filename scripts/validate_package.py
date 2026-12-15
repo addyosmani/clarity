@@ -146,11 +146,12 @@ def main() -> int:
         passed("prose_stats.py counts words and names in a non-Latin script")
 
     english = analyze("Yesterday Anton Petrov checked twelve files in Moscow.")
-    noted = ["phrase lists are English" in report(stats) for stats in (russian, english)]
-    if noted != [True, False]:
-        fail(f"English-lists note on (Russian, English) text: {noted}; expected [True, False]", failures)
+    mixed = analyze("Yesterday Anton said привет to the team in Moscow.")
+    noted = ["phrase lists are English" in report(stats) for stats in (russian, english, mixed)]
+    if noted != [True, False, False]:
+        fail(f"English-lists note on (Russian, English, mixed) text: {noted}", failures)
     else:
-        passed("prose_stats.py says its lists are English on non-Latin text only")
+        passed("prose_stats.py says its lists are English only when most words are non-Latin")
 
     if failures:
         print(f"\n{len(failures)} validation failure(s)")
