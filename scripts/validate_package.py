@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from prose_stats import analyze
+from prose_stats import analyze, report
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -144,6 +144,13 @@ def main() -> int:
         fail(f"prose_stats.py counts (words, anchors per 100) {counted}; expected (8, 37.5)", failures)
     else:
         passed("prose_stats.py counts words and names in a non-Latin script")
+
+    english = analyze("Yesterday Anton Petrov checked twelve files in Moscow.")
+    noted = ["phrase lists are English" in report(stats) for stats in (russian, english)]
+    if noted != [True, False]:
+        fail(f"English-lists note on (Russian, English) text: {noted}; expected [True, False]", failures)
+    else:
+        passed("prose_stats.py says its lists are English on non-Latin text only")
 
     if failures:
         print(f"\n{len(failures)} validation failure(s)")
