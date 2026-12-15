@@ -45,6 +45,7 @@ $clarity Review incident-reviews.md. Do not modify the file.
 Clarity identifies the job of the piece and its largest material problem before reporting passage-level findings. A typical finding is shaped like this:
 
 ```txt
+Finding:      1
 Passage:      "Incident reviews play a crucial role..."
 Verdict:      ask-author
 Pattern:      Importance without mechanism
