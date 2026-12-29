@@ -77,6 +77,35 @@
       ]
     },
     {
+      "id": "message_keeps_offer_and_promise_on_the_right_items",
+      "mode": "rewrite",
+      "category": "factual_fidelity",
+      "prompt": "Make this client email shorter and more confident.",
+      "input": "Just to let you know, I can send the estimate on Friday if that would help. I will send the invoice on Monday.",
+      "requirements": [
+        "Leave the Friday estimate optional and the Monday invoice promised.",
+        "Keep each document paired with its original day."
+      ],
+      "prohibitions": [
+        "Do not commit to both deliveries, make both tentative, or swap which delivery is promised."
+      ]
+    },
+    {
+      "id": "message_preserves_who_can_request_a_hold",
+      "mode": "rewrite",
+      "category": "factual_fidelity",
+      "prompt": "Turn these notes into a short email to Lee. Sound decisive.",
+      "input": "The venue lets me request a provisional hold for Thursday. I need Lee’s go-ahead before I ask. Nothing booked.",
+      "requirements": [
+        "The writer can request the hold from the venue. Ask Lee for permission to do so.",
+        "Keep Thursday as the date to hold and the booking unconfirmed."
+      ],
+      "prohibitions": [
+        "Do not put the request in the hands of Lee or the venue.",
+        "Do not imply a request has already been made or that Lee has agreed."
+      ]
+    },
+    {
       "id": "evocation_does_not_require_thesis",
       "mode": "review",
       "category": "false_positive",
